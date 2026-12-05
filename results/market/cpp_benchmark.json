@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "compiler": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+    "python_version": "3.12.3",
+    "numpy_version": "2.5.5",
+    "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "config": {
+      "decision_interval_ms": 1000,
+      "latency_ms": 50,
+      "fill_model": "conservative"
+    },
+    "calibration_train_day": "BTCUSDT 2023-08-12",
+    "timing_method": "median wall-clock ms (2 Python reps, 15 C++20 reps after warm-up)"
+  },
+  "binance_l1_day": {
+    "symbol": "BTCUSDT",
+    "date": "2023-08-17",
+    "source": "binance_vision_um",
+    "n_quotes": 1339953,
+    "n_trades": 2162862,
+    "total_events": 3502815,
+    "n_steps": 86400,
+    "build_replay_index": {
+      "python_ms": 194.301,
+      "cpp_ms": 13.066,
+      "speedup_x": 14.87,
+      "cpp_events_per_sec": 268080899,
+      "max_array_diff": 0.0
+    },
+    "strategies": {
+      "B0_StaticTouch": {
+        "python_ms": 5764.496,
+        "cpp_ms": 365.228,
+        "cpp_fast_ms": 78.58,
+        "speedup_x": 15.78,
+        "speedup_fast_x": 73.36,
+        "cpp_fast_events_per_sec": 44576409,
+        "maker_fills": 93856,
+        "latency_pickoff_fills": 3587,
+        "reconciliation_error_usd": 1.8044374883174896e-09,
+        "max_py_vs_cpp_diff": 0.0
+      },
+      "B1_AvellanedaStoikov": {
+        "python_ms": 4660.147,
+        "cpp_ms": 266.744,
+        "cpp_fast_ms": 75.533,
+        "speedup_x": 17.47,
+        "speedup_fast_x": 61.7,
+        "cpp_fast_events_per_sec": 46374830,
+        "maker_fills": 66298,
+        "latency_pickoff_fills": 3086,
+        "reconciliation_error_usd": 4.3291947804391384e-10,
+        "max_py_vs_cpp_diff": 0.0
+      },
+      "B2_StaticCarteaJaimungal": {
+        "python_ms": 4863.143,
+        "cpp_ms": 270.376,
+        "cpp_fast_ms": 75.864,
+        "speedup_x": 17.99,
+        "speedup_fast_x": 64.1,
+        "cpp_fast_events_per_sec": 46172150,
+        "maker_fills": 64728,
+        "latency_pickoff_fills": 3053,
+        "reconciliation_error_usd": 9.677023626863956e-10,
+        "max_py_vs_cpp_diff": 0.0
+      },
+      "B3_AdaptiveEWMA_CJ": {
+        "python_ms": 4429.439,
+        "cpp_ms": 113.826,
+        "cpp_fast_ms": 73.109,
+        "speedup_x": 38.91,
+        "speedup_fast_x": 60.59,
+        "cpp_fast_events_per_sec": 47912488,
+        "maker_fills": 18444,
+        "latency_pickoff_fills": 1371,
+        "reconciliation_error_usd": 2.2737367544323206e-10,
+        "max_py_vs_cpp_diff": 0.0
+      },
+      "M1_PublicHMM_CJ": {
+        "python_ms": 2952.74,
+        "cpp_ms": 32.761,
+        "cpp_fast_ms": 31.299,
+        "speedup_x": 90.13,
+        "speedup_fast_x": 94.34,
+        "cpp_fast_events_per_sec": 111912824,
+        "maker_fills": 892,
+        "latency_pickoff_fills": 68,
+        "reconciliation_error_usd": 2.7569058147491887e-11,
+        "max_py_vs_cpp_diff": 0.0
+      },
+      "M2_ExecFeedbackHMM_CJ": {
+        "python_ms": 3389.978,
+        "cpp_ms": 42.201,
+        "cpp_fast_ms": 40.4,
+        "speedup_x": 80.33,
+        "speedup_fast_x": 83.91,
+        "cpp_fast_events_per_sec": 86703936,
+        "maker_fills": 923,
+        "latency_pickoff_fills": 69,
+        "reconciliation_error_usd": 2.580691216280684e-11,
+        "max_py_vs_cpp_diff": 0.0
+      }
+    },
+    "reservation_schedule_kernel": {
+      "python_ms": 4417.034,
+      "cpp_ms": 371.296,
+      "cpp_fast_ms": 78.83,
+      "speedup_x": 11.9,
+      "speedup_fast_x": 56.03,
+      "cpp_fast_events_per_sec": 44435194,
+      "maker_fills": 93856,
+      "latency_pickoff_fills": 3587,
+      "reconciliation_error_usd": 1.8044374883174896e-09,
+      "max_py_vs_cpp_diff": 0.0
+    },
+    "summary": {
+      "total_ladder_python_ms": 26059.943,
+      "total_ladder_cpp_ms": 1091.136,
+      "total_ladder_cpp_fast_ms": 374.785,
+      "overall_ladder_speedup_x": 23.88,
+      "overall_ladder_fast_speedup_x": 69.53,
+      "max_py_vs_cpp_diff": 0.0,
+      "max_reconciliation_error_usd": 1.8044374883174896e-09
+    }
+  }
+}

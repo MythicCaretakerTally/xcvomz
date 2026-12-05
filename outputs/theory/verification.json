@@ -1,0 +1,163 @@
+{
+  "checks": {
+    "adaptive_identification": true,
+    "economic_and_information_inequalities": true,
+    "independent_quadrature": {
+      "fill_law_error": 5.551115123125783e-17,
+      "kl_error": 2.220446049250313e-16,
+      "refinement_error": 4.440892098500626e-16,
+      "reward_error": 8.326672684688674e-17
+    },
+    "raw_noise_ledger": {
+      "maximum_standardized_error": 2.6139666484869375,
+      "results": [
+        {
+          "action": 0,
+          "mean": 0.0,
+          "regime": 1,
+          "se": 0.0
+        },
+        {
+          "action": 1,
+          "mean": -0.042499765877898464,
+          "regime": 1,
+          "se": 0.000387822332256463
+        },
+        {
+          "action": 2,
+          "mean": -0.02885999152205891,
+          "regime": 1,
+          "se": 0.00031103004336635294
+        },
+        {
+          "action": 3,
+          "mean": -0.04228922591346253,
+          "regime": 1,
+          "se": 0.00038708886808531083
+        },
+        {
+          "action": 4,
+          "mean": -0.07597705579136099,
+          "regime": 1,
+          "se": 0.00044102966221936334
+        },
+        {
+          "action": 5,
+          "mean": -0.06578744943552144,
+          "regime": 1,
+          "se": 0.0004266826174748794
+        },
+        {
+          "action": 6,
+          "mean": -0.02846463052572229,
+          "regime": 1,
+          "se": 0.0003111737020732301
+        },
+        {
+          "action": 7,
+          "mean": -0.06561342840362075,
+          "regime": 1,
+          "se": 0.0004277644502090989
+        },
+        {
+          "action": 8,
+          "mean": -0.054106438047781195,
+          "regime": 1,
+          "se": 0.0003938853965876203
+        },
+        {
+          "action": 9,
+          "mean": -0.053491193639017366,
+          "regime": 1,
+          "se": 0.0005989032186549052
+        },
+        {
+          "action": 10,
+          "mean": -0.05450880636106997,
+          "regime": 1,
+          "se": 0.0005989032186549052
+        },
+        {
+          "action": 0,
+          "mean": 0.0,
+          "regime": -1,
+          "se": 0.0
+        },
+        {
+          "action": 1,
+          "mean": 0.03907055474563915,
+          "regime": -1,
+          "se": 0.00038601748767210967
+        },
+        {
+          "action": 2,
+          "mean": 0.04044157817674092,
+          "regime": -1,
+          "se": 0.000325360689835242
+        },
+        {
+          "action": 3,
+          "mean": 0.03965928022277242,
+          "regime": -1,
+          "se": 0.0003850940960061686
+        },
+        {
+          "action": 4,
+          "mean": 0.08753205096841157,
+          "regime": -1,
+          "se": 0.0004281073706358079
+        },
+        {
+          "action": 5,
+          "mean": 0.08548595439951334,
+          "regime": -1,
+          "se": 0.00042369745146070845
+        },
+        {
+          "action": 6,
+          "mean": 0.04024963396497429,
+          "regime": -1,
+          "se": 0.00032396692638913686
+        },
+        {
+          "action": 7,
+          "mean": 0.08466791671061344,
+          "regime": -1,
+          "se": 0.00042411544931892763
+        },
+        {
+          "action": 8,
+          "mean": 0.08392581214171521,
+          "regime": -1,
+          "se": 0.0004035164810376004
+        },
+        {
+          "action": 9,
+          "mean": -0.053491193639017366,
+          "regime": -1,
+          "se": 0.0005989032186549052
+        },
+        {
+          "action": 10,
+          "mean": -0.05450880636106997,
+          "regime": -1,
+          "se": 0.0005989032186549052
+        }
+      ],
+      "samples_per_regime": 250000,
+      "simultaneous_tolerance_standard_errors": 6.5
+    },
+    "tail_likelihood_and_invalid_assumptions": true
+  },
+  "numpy": "2.5.3",
+  "python": "3.12.11",
+  "runtime_seconds": 0.3963061668910086,
+  "scope": "Independent stationary-reduction and exact-likelihood evidence; not final policy evaluation",
+  "seed": 2026092403,
+  "sha256": {
+    "docs/model_spec.md": "5bc432bd1c9efeb97e70697f6e46b4769c21889dbbe8a9d38cd0a5155a84f329",
+    "src/trade_learning/theory.py": "ea9f83ab12221d4168ae424ea7a13f6afab612eb1504c2955f8c04feed021ce3",
+    "verification/verify_theory.py": "20f6cd701ef5ac6d5f6423821e3ed12fd2da279e3ce3a96ae06d89c124e64cce"
+  },
+  "status": "passed"
+}
